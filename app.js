@@ -1,7 +1,7 @@
 let provider, signer, user, contract, token, chart;
 
-const contractAddress = "0xBC5d51c9379363dA30e7C4Aeb55ed9eC791325E6";
-const tokenAddress = "0xBC5d51c9379363dA30e7C4Aeb55ed9eC791325E6";
+const contractAddress = "0x2bd4968c1fC8a385C00D53a9Ee695141F44169D1";
+const tokenAddress = "0x2bd4968c1fC8a385C00D53a9Ee695141F44169D1";
 
 const abi = [
     "function owner() view returns(address)",
